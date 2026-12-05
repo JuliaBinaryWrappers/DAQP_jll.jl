@@ -1,160 +1,160 @@
 [[DAQP]]
 arch = "aarch64"
-git-tree-sha1 = "e3f4f475ba370f6264bb9acbcb9a143060bb6b4f"
+git-tree-sha1 = "2f7775eef11082b4e71ab990df88b13c6cb9725e"
 os = "macos"
 
     [[DAQP.download]]
-    sha256 = "3696ca0f3cea700b3cf5779005a492fc84ad30eb274c489ee4000864b4adafb4"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.aarch64-apple-darwin.tar.gz"
+    sha256 = "235e88028c996e6977924e2742975675ed011e6b8e913c7a5aaafc250268aaa5"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-apple-darwin.tar.gz"
 [[DAQP]]
 arch = "aarch64"
-git-tree-sha1 = "c7a9ee1b433e2264cf945cb0e0aecaa2b8b5c3ae"
+git-tree-sha1 = "e987e44ba951014dd61ccd169984b0a233665669"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "9405eb5f8677a411d68e2ae6d959e1928dc357c71d49572100780f07a420ed64"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "0ac7c509c97169fd729f4d5e74899e8707c4a146c233f185fc28c8766aecfb40"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-linux-gnu.tar.gz"
 [[DAQP]]
 arch = "aarch64"
-git-tree-sha1 = "097aee2939065cd903863b2a8dd3cc112ff49ac6"
+git-tree-sha1 = "8693a828ddc13b2ba9f009d819ef7b95de0c8511"
 libc = "musl"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "5c2262d27288f60c2001f989960398b986557624fc4f7e6cec7a2a1c200d300e"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.aarch64-linux-musl.tar.gz"
+    sha256 = "ea20b1188606b5b3dba5c0abcea37fc369c28b3bb3b9096a211ac102693f3fe9"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-linux-musl.tar.gz"
 [[DAQP]]
 arch = "aarch64"
-git-tree-sha1 = "85dbcb78aeda9aebd99f3340c5bf67fe300deecd"
+git-tree-sha1 = "67a6a50b34cd37a4b543a4447666ff39c9757665"
 os = "freebsd"
 
     [[DAQP.download]]
-    sha256 = "722f7f2764a5338f718fe013a569d54d39d24995bed741b8aacc189b7347c1d3"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "cdeec080640aa25d8f8d13e410052ba220d9586697f62cec9227afbc7dfb051a"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-unknown-freebsd.tar.gz"
 [[DAQP]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "5a7841278aa25499bf50201d02884e83f069709d"
+git-tree-sha1 = "4cbe3f30d874b3f10dad684c1517cce6f3134d76"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "a49cc640f5297b48c7439bdcd68e82ac2c6bebda9045fa4f2913c9170599ffb3"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "2b137ca2e1d92a0e45102270ca88b8a1167aeadeef93390964f13bac5c219d34"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv6l-linux-gnueabihf.tar.gz"
 [[DAQP]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "281473f8e8a403cabeb22297b523660cdf90c120"
+git-tree-sha1 = "f576fe0bcd4dad3e27cdd6dea1f726dafb198691"
 libc = "musl"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "1fed7dab7a15c1fb1b95399e82f1d1112fa6f29398983f5d039e1233bcd9c514"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "ae0d9e88965595790b68151fac93ea172a84d1dcf1ffe41fd1c27ebfa41d816f"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv6l-linux-musleabihf.tar.gz"
 [[DAQP]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "206465621c7f59de4fa6d0c6c870bd69a6216f10"
+git-tree-sha1 = "373f4cbb763a885c44de7699c9e8422a67ff98cf"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "9c5d48a237162d96cee16e3536f6d17047f63eb327762826d08a439a91c6d0ff"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "92938967bdca59474aaf33b95b9709efd8a74ae5795d90b051a2e3fece0c9d5a"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv7l-linux-gnueabihf.tar.gz"
 [[DAQP]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "023bf9bc96125894ed3bdfff07f504f747e48386"
+git-tree-sha1 = "74ad96890339e28385c83f3547800621af1c28c0"
 libc = "musl"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "e9793bbd098e51ebd507234b6f3d7a20701d31337f30fc5caa05b7f56a4f0f97"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "79d8535a19d2aba6361d3e72a7e277cbeee2b8d3bcf85e5aa6684977b511208f"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv7l-linux-musleabihf.tar.gz"
 [[DAQP]]
 arch = "i686"
-git-tree-sha1 = "148f36161c0c50d02a7982ed9a264cabb1f68c0f"
+git-tree-sha1 = "16888b2f397025258027db4fdfa657d737f8d82b"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "58f9d564e37aaa1911eef95f1b60531be05186a9778358fdb1b09b3f4b6fbc22"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.i686-linux-gnu.tar.gz"
+    sha256 = "2f1df537db9af972927e552d09eadc49858b19891d339284225419cdace8b613"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-linux-gnu.tar.gz"
 [[DAQP]]
 arch = "i686"
-git-tree-sha1 = "19487d31f7de5ede50acd8b7ca071db9f289c567"
+git-tree-sha1 = "8918728a755cee342f25727bbef6bffb7afcc600"
 libc = "musl"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "25e43e413c0585ffe3aaa2a93b73df4ced84e35c3e1c0b893814952407efcc46"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.i686-linux-musl.tar.gz"
+    sha256 = "f931708826d028cf4c0b44ece12c67774d2cf13da8f87d5b1458195afdb0da2d"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-linux-musl.tar.gz"
 [[DAQP]]
 arch = "i686"
-git-tree-sha1 = "a16e84868c16ab1d3003103d7dd7cde9a30211df"
+git-tree-sha1 = "6ce728995381b519b848999bfb511ed2e2afd7d3"
 os = "windows"
 
     [[DAQP.download]]
-    sha256 = "1906effbbf1f5f82f608da3a4cb75125eb17f4c4be09b80d476524afff696bad"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.i686-w64-mingw32.tar.gz"
+    sha256 = "d2d630b1e22d47d585770b9a0df27a438061570b641283295980f4cfe9c02c80"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-w64-mingw32.tar.gz"
 [[DAQP]]
 arch = "powerpc64le"
-git-tree-sha1 = "992eadb9255592895f5a18b51e4b9a0073bfc4bc"
+git-tree-sha1 = "bbca66875339e9138d9c5a23d125f2598b29abd6"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "75058d9e05336c31dab08423554df12cf9d96066284bf69e2e7d323c3eacb4d5"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "372751e200fb0dd309712cfd800130c0204a9c9ed3697bc0afefa2dd9d5f2d9e"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.powerpc64le-linux-gnu.tar.gz"
 [[DAQP]]
 arch = "riscv64"
-git-tree-sha1 = "4be4025a1f3a076b3d74fd190956bd62376bcb9a"
+git-tree-sha1 = "034bcf164de34fa1502de578ba07432c85a8401d"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "92ff4929f802a76982bae20ad59200e40a06cbfa6e3be9d96b3d44c0f58f692d"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "5fbb2344e13f6ffb09d5adf8fa76881658ea948b9e339dd39041383e4d619ef6"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.riscv64-linux-gnu.tar.gz"
 [[DAQP]]
 arch = "x86_64"
-git-tree-sha1 = "f7681bcb3ad8133f77e3976ad20eb9af717aea58"
+git-tree-sha1 = "a59380b7e05e4e12b3cbf491a71322e693da3eaa"
 os = "macos"
 
     [[DAQP.download]]
-    sha256 = "c491d8d0aa5bf14a843b7e67206e6b3c9791a670ee1aaf452b18a1fc0017a5be"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.x86_64-apple-darwin.tar.gz"
+    sha256 = "a61f63a2194f356f6456115bef110ef0661706d9cfa158ad6ba3d4b478c70dc8"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-apple-darwin.tar.gz"
 [[DAQP]]
 arch = "x86_64"
-git-tree-sha1 = "856180014604db2b396d909c411f3609c5db3f08"
+git-tree-sha1 = "c4884a6459d31e2b44f606340305338fd9531468"
 libc = "glibc"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "4d10018c56777e253ade6b7d60bc66cb8784c6cece6d3ce083ea1429498bfa8c"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "12e9c300c5194b40986986c5edf01965f262b25061d0a9369c6f0e928a1e541e"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-linux-gnu.tar.gz"
 [[DAQP]]
 arch = "x86_64"
-git-tree-sha1 = "f5b4fe80b12bf8bbea57ce5355cd1823a43c62af"
+git-tree-sha1 = "4c0614fe928aa6ec6fde1c4a131fde72267f6bbd"
 libc = "musl"
 os = "linux"
 
     [[DAQP.download]]
-    sha256 = "559cdb7bb1eda0934f09efc62129880f6186897fdf979edd13977bc26bcc24a3"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.x86_64-linux-musl.tar.gz"
+    sha256 = "fa220fa5ebf9d3beb46e30018354aa93a4265ccd2ee4104bd1f89b6b43cc4193"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-linux-musl.tar.gz"
 [[DAQP]]
 arch = "x86_64"
-git-tree-sha1 = "7e08c1c675d76fd9685207694510c6aea24105a4"
+git-tree-sha1 = "45f2e85063579b96f9a912120d6df2de9da26d3e"
 os = "freebsd"
 
     [[DAQP.download]]
-    sha256 = "28a02ffe6064c1030bcc3510dc60d10abb52adbe8d8cf3542df0b84872dc7c81"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "54833a30389aeac633b99d4d9c71f0c075e4a2876144e4935dea15c6005f5559"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-unknown-freebsd.tar.gz"
 [[DAQP]]
 arch = "x86_64"
-git-tree-sha1 = "0f68ba7119c5023f39529cbf4464913881a32cd3"
+git-tree-sha1 = "9f6882214d5650add45404bdd7f0a655243a9611"
 os = "windows"
 
     [[DAQP.download]]
-    sha256 = "f006c774e15c4ea677e9d36dddbcdf3c79b266d179869544c3b1573a8250f4dd"
-    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.11.2+0/DAQP.v0.11.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "8f2ad7abfef11c6ffdb39899f9654525a7dacc67833e365581d9cc4492ba21ab"
+    url = "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-w64-mingw32.tar.gz"
